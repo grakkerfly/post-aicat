@@ -1,6 +1,6 @@
 function configureLinks() {
     return {
-        twitter: "https://twitter.com/",
+        twitter: "https://x.com/postAICAT",
         pump: "https://pump.fun/",
         lore: "https://x.com/eastdakota/status/2128329678633287903"
     };
