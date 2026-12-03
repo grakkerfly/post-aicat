@@ -105,3 +105,21 @@ footer { background: #0009; }
     #lore-panel { width: 88%; margin: 12px auto 0; }
     .media-stage { height: auto; }
 }
+
+.cat-label {
+    display: flex;
+    position: static;
+    flex: 0 0 175px;
+    margin: 0 8px 5px 0;
+    transform: rotate(-4deg);
+    align-self: center;
+}
+.cat-label img { width: 175px; max-width: 100%; border: 1px solid #8aab65; box-shadow: 4px 4px #0008; }
+.lore-note { flex: 1 1 330px; max-width: 580px; align-self: center; }
+.floating-link { flex: 0 0 100%; margin: -5px 0 10px; text-align: center; transform: rotate(-3deg); }
+@media (max-width: 750px) {
+    .cat-label { flex-basis: 125px; margin: 0 auto 12px; }
+    .cat-label img { width: 125px; }
+    .lore-note { flex-basis: 100%; }
+    .floating-link { margin: 0 0 10px; }
+}

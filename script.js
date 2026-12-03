@@ -1,6 +1,6 @@
 function configureLinks() {
     return {
-        twitter: "https://x.com/postAICAT",
+        twitter: "https://twitter.com/",
         pump: "https://pump.fun/",
         lore: "https://x.com/eastdakota/status/2128329678633287903"
     };
@@ -21,6 +21,7 @@ const effectsButton = document.getElementById("effects-toggle");
 const pauseButton = document.getElementById("video-toggle");
 const errorLayer = document.getElementById("error-layer");
 const media = [
+    { name: "0.PNG", type: "image", src: "assets/0.PNG" },
     { name: "1.mp4", type: "video", src: "assets/1.mp4" },
     { name: "1.PNG", type: "image", src: "assets/1.PNG" },
     { name: "2.PNG", type: "image", src: "assets/2.PNG" },
@@ -28,7 +29,7 @@ const media = [
     { name: "4.PNG", type: "image", src: "assets/4.PNG" },
     { name: "5.PNG", type: "image", src: "assets/5.PNG" }
 ];
-let mediaIndex = 0;
+let mediaIndex = 1;
 let soundEnabled = false;
 let backgroundPaused = false;
 let effectsEnabled = !matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -110,7 +111,7 @@ galleryVideo.addEventListener("volumechange", () => {
     }
 });
 
-showMedia(0);
+showMedia(1);
 
 const errors = [
     ["cat.exe", "The operation completed incorrectly."],
